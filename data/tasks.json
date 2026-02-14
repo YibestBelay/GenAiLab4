@@ -1,0 +1,26 @@
+[
+  {
+    "task_id": "summarization",
+    "user_input": "Summarize the following article about climate change impacts in Africa.",
+    "expected_schema": {
+      "summary": "string"
+    }
+  },
+  {
+    "task_id": "structured_extraction",
+    "user_input": "John met the team on Jan 12 and agreed to deliver the report by Jan 20.",
+    "expected_schema": {
+      "name": "string",
+      "date": "string",
+      "action_items": "array"
+    }
+  },
+  {
+    "task_id": "email_drafting",
+    "user_input": "Write a professional follow-up email after a job interview.",
+    "expected_schema": {
+      "subject": "string",
+      "body": "string"
+    }
+  }
+]
